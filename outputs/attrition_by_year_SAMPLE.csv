@@ -1,0 +1,4 @@
+year,start_hc,end_hc,avg_hc,joiners,leavers,voluntary_leavers,regretted_leavers,attrition_rate_pct
+2023,760,793,776.5,185,152,125,79,19.58
+2024,793,868,830.5,200,125,104,61,15.05
+2025,868,932,900.0,215,151,132,83,16.78

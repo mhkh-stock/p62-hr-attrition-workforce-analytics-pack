@@ -1,0 +1,9 @@
+department,filled_requisitions,mean_days,median_days,min_days,max_days
+Engineering,169,51.9,51.0,26,79
+Product,46,49.3,48.0,9,86
+Sales,88,35.0,36.0,9,59
+Customer Support,103,28.9,27.0,9,58
+Operations,68,32.1,31.0,9,79
+Finance,46,44.0,43.5,19,68
+People & Culture,28,40.1,41.5,18,64
+Marketing,52,41.0,44.0,9,68

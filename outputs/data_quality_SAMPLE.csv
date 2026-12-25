@@ -1,0 +1,25 @@
+rule,passed,detail
+employee_id unique,True,1360 rows
+departments in agreed list,True,"Customer Support, Engineering, Finance, Marketing, Operations, People & Culture, Product, Sales"
+levels in L1-L6,True,"L1, L2, L3, L4, L5, L6"
+salary inside stated band for level,True,"PKR 80,000-868,000/month"
+hire_date parses and <= as-of,True,as-of 2025-12-31
+exit_date after hire_date for every leaver,True,428 leavers
+"exit fields complete for leavers, blank for active",True,exit_type/reason/regretted
+regretted only on voluntary exits,True,definition check
+performance rating 1-5,True,1-5
+overtime and commute non-negative,True,>= 0
+promotion lag non-negative and <= tenure months,True,snapshot at exit/as-of
+every manager belongs to one department,True,43 managers
+requisition_id unique,True,650 requisitions
+filled requisitions have filled_date and time-to-fill,True,600 filled
+time_to_fill = filled - opened on filled requisitions,True,days
+open/cancelled requisitions have no filled_date,True,status hygiene
+application_id unique,True,23409 applications
+channels in agreed list,True,"Agency, Direct, Job board, LinkedIn, Referral"
+applications reference known requisitions,True,referential integrity
+application department matches its requisition,True,join check
+"stage dates present exactly up to stage_reached, in order",True,funnel hygiene
+exactly one joined application per filled requisition,True,one hire per requisition
+joined applications reconcile to 2023-2025 hires,True,600 hires
+no exit after as-of date,True,as-of 2025-12-31

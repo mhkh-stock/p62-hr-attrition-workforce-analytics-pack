@@ -1,0 +1,44 @@
+manager_id,department,start_hc,end_hc,avg_hc,leavers,regretted_leavers,voluntary_leavers,attrition_rate_pct,regretted_rate_pct
+M-SAL-06,Sales,17,15,16.0,9,5,8,56.25,31.25
+M-SUP-03,Customer Support,21,17,19.0,10,6,8,52.63,31.58
+M-MKT-02,Marketing,17,18,17.5,8,4,8,45.71,22.86
+M-SAL-04,Sales,12,10,11.0,5,2,5,45.45,18.18
+M-SAL-05,Sales,13,14,13.5,6,4,6,44.44,29.63
+M-SAL-02,Sales,23,18,20.5,9,6,9,43.9,29.27
+M-SUP-01,Customer Support,24,21,22.5,9,3,8,40.0,13.33
+M-MKT-04,Marketing,12,15,13.5,4,2,2,29.63,14.81
+M-MKT-01,Marketing,19,16,17.5,5,2,4,28.57,11.43
+M-ENG-07,Engineering,18,17,17.5,5,4,5,28.57,22.86
+M-SUP-07,Customer Support,11,13,12.0,3,3,3,25.0,25.0
+M-OPS-03,Operations,23,26,24.5,6,2,3,24.49,8.16
+M-PRD-03,Product,12,14,13.0,3,2,3,23.08,15.38
+M-ENG-10,Engineering,32,32,32.0,6,3,5,18.75,9.38
+M-SAL-01,Sales,21,22,21.5,4,2,4,18.6,9.3
+M-ENG-01,Engineering,28,28,28.0,5,2,3,17.86,7.14
+M-OPS-02,Operations,18,17,17.5,3,3,3,17.14,17.14
+M-ENG-02,Engineering,23,24,23.5,4,2,4,17.02,8.51
+M-MKT-03,Marketing,19,20,19.5,3,3,3,15.38,15.38
+M-SUP-02,Customer Support,19,23,21.0,3,0,2,14.29,0.0
+M-ENG-09,Engineering,12,16,14.0,2,2,2,14.29,14.29
+M-SUP-04,Customer Support,14,16,15.0,2,2,2,13.33,13.33
+M-FIN-02,Finance,31,31,31.0,4,3,4,12.9,9.68
+M-OPS-01,Operations,21,26,23.5,3,1,2,12.77,4.26
+M-SUP-06,Customer Support,24,26,25.0,3,2,2,12.0,8.0
+M-FIN-03,Finance,27,27,27.0,3,1,3,11.11,3.7
+M-PPL-01,People & Culture,18,21,19.5,2,1,1,10.26,5.13
+M-OPS-04,Operations,17,22,19.5,2,0,1,10.26,0.0
+M-PRD-04,Product,20,21,20.5,2,1,1,9.76,4.88
+M-PRD-02,Product,21,21,21.0,2,0,2,9.52,0.0
+M-PRD-01,Product,22,23,22.5,2,1,2,8.89,4.44
+M-SUP-05,Customer Support,22,23,22.5,2,2,2,8.89,8.89
+M-ENG-04,Engineering,25,27,26.0,2,1,2,7.69,3.85
+M-ENG-05,Engineering,25,28,26.5,2,1,2,7.55,3.77
+M-OPS-05,Operations,13,16,14.5,1,0,1,6.9,0.0
+M-PPL-02,People & Culture,30,30,30.0,2,2,2,6.67,6.67
+M-ENG-08,Engineering,16,18,17.0,1,0,1,5.88,0.0
+M-ENG-12,Engineering,17,19,18.0,1,0,1,5.56,0.0
+M-SAL-03,Sales,20,30,25.0,1,1,1,4.0,4.0
+M-ENG-11,Engineering,23,29,26.0,1,1,1,3.85,3.85
+M-ENG-06,Engineering,24,28,26.0,1,1,1,3.85,3.85
+M-FIN-01,Finance,24,27,25.5,0,0,0,0.0,0.0
+M-ENG-03,Engineering,20,27,23.5,0,0,0,0.0,0.0
